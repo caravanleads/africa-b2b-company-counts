@@ -1,12 +1,12 @@
-# Africa B2B company counts by country and niche (December 2026)
+# Africa B2B company counts by country and niche (13 December 2026)
 
-Which African markets have the most listed businesses, and in which niches? This repository gives counts only: **173,884 company records in 12 African countries and 49 niches**, collected October to December 2026 for the [Caravan Leads](https://caravanleads.com) catalogue.
+Which African markets have the most listed businesses, and in which niches? This repository gives counts only: **178,727 company records in 12 African countries and 49 niches**, from the [Caravan Leads](https://caravanleads.com) catalogue.
 
-**By country:** Egypt 67,487, Nigeria 59,185, Kenya 18,048, Ghana 17,405, South Africa 3,044, Tanzania 2,787, Uganda 2,385, Libya 955, Zimbabwe 794, Morocco 628, Zambia 619, Algeria 547 (a company that works in several niches is counted once per niche).
+**By country:** Egypt 71,134, Nigeria 59,712, Kenya 18,498, Ghana 17,624, South Africa 3,044, Tanzania 2,787, Uganda 2,385, Libya 955, Zimbabwe 794, Morocco 628, Zambia 619, Algeria 547 (a company that works in several niches is counted once per niche).
 
-**Contact coverage across all rows:** 172,103 records carry a phone number, 21,181 publish an email, 44,302 have WhatsApp or Telegram on record, and 33,936 WhatsApp numbers are marked verified. In Africa, messaging apps reach about twice as many companies as email.
+**Contact coverage across all rows:** 176,869 records carry a phone number, 21,640 publish an email, 48,635 have WhatsApp or Telegram on record, and 38,427 WhatsApp numbers are marked verified.
 
-**Largest niches across the 12 countries:** restaurants and cafes 21,054, pharma 17,536, medical equipment 12,431, importers and wholesalers 12,025, schools 7,360, phones 7,045.
+**Largest niches across the countries:** Restaurants & cafes 23,170, Pharma 17,536, Medical equipment 12,431, Importers & wholesalers 12,070, Factories 8,258, Schools 7,360.
 
 ## Files
 
