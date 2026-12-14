@@ -1,4 +1,4 @@
-# Africa B2B company counts by country and niche (13 December 2026)
+# Africa B2B company counts by country and niche (14 December 2026)
 
 Which African markets have the most listed businesses, and in which niches? This repository gives counts only: **178,727 company records in 12 African countries and 49 niches**, from the [Caravan Leads](https://caravanleads.com) catalogue.
 
